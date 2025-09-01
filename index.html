@@ -1,13 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Manage account</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="./output.css">
-</head>
-<body class="h-screen">
-    
-</body>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="./output.css" />
+  </head>
+  <body class="bg-[#96A6FF] h-screen flex flex-col justify-center items-center">
+    <main>
+      <section
+        class="bg-[#EFF2FF] w-[389px] h-[610px] rounded-2xl flex flex-col justify-center items-center gap-[16px]"
+      >
+        <div class="relative">
+          <img
+            class="size-[112px] rounded-full ring-4 ring-[#556DE8] ring-offset-2"
+            src="./img/profile.png"
+            alt=""
+          />
+          <img
+            class="absolute size-[32px] bottom-0 right-0"
+            src="./img/camera.svg"
+            alt=""
+          />
+        </div>
+        <div>
+          <h4 class="font-bold text-[20px] text-[#212121]">Steven Rogers</h4>
+        </div>
+        <div>
+          <p class="font-light text-[14px] text-[#212121A3]">
+            steven.rogers@gmail.com
+          </p>
+        </div>
+        <div>
+          <button class="border-1 rounded-2xl p-1 w-[249px]">
+            Manage Account
+          </button>
+        </div>
+        <div class="flex flex-col gap-[10px]">
+          <div
+            class="flex flex-row items-center bg-white w-[357px] h-[56px] rounded-2xl"
+          >
+            <img class="size-[40px] ml-[20px]" src="./img/s-green.svg" alt="" />
+            <div class="ml-[10px]">
+              <h5 class="font-medium text-[14px]">steven.test</h5>
+              <p class="font-light text-[12px]">steven.test@gmail.com</p>
+            </div>
+          </div>
+          <div
+            class="flex flex-row items-center bg-white w-[357px] h-[56px] rounded-2xl"
+          >
+            <img
+              class="size-[40px] ml-[20px]"
+              src="./img/d-violet.png"
+              alt=""
+            />
+            <div class="ml-[10px]">
+              <h5 class="font-medium text-[14px]">dev.steven</h5>
+              <p class="font-light text-[12px]">steven.test@gmail.com</p>
+            </div>
+          </div>
+          <div
+            class="flex flex-row items-center bg-white w-[357px] h-[56px] rounded-2xl"
+          >
+            <img class="size-[40px] ml-[20px]" src="./img/plus.svg" alt="" />
+            <div class="ml-[10px]">
+              <h5 class="font-medium text-[14px]">Add new account</h5>
+            </div>
+          </div>
+          <div
+            class="flex flex-row items-center bg-white w-[357px] h-[56px] rounded-2xl"
+          >
+            <img class="size-[40px] ml-[20px]" src="./img/log-out.svg" alt="" />
+            <div class="ml-[10px]">
+              <h5 class="font-medium text-[14px] opacity-[0.64]">
+                Log out from all accounts
+              </h5>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p class="text-[#212121A3] font-light text-[12px]">Privacy Policy</p>
+        </div>
+      </section>
+    </main>
+  </body>
 </html>
